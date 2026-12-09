@@ -122,7 +122,7 @@ system_module_map = rule(
         "sysroot_files": attr.label(),
         "sysroot_path": attr.string(),
         "_module_map_template": attr.label(
-            default = "template.modulemap",
+            default = Label("//toolchain/internal/module_map:template.modulemap"),
             allow_single_file = True,
         ),
     },
